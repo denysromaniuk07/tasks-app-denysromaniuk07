@@ -1,4 +1,4 @@
-FROM python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+FROM python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
 
 # Pick up Debian security fixes the base image does not have yet: zlib1g (CVE-2026-85091), libzstd1 (CVE-2026-124851)
 RUN apt-get update \
